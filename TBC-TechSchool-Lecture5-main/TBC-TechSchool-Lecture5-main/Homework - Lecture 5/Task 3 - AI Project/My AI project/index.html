@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მოტივაციური ციტატების გენერატორი</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen p-6">
+
+    <div class="max-w-2xl mx-auto">
+
+        <!-- სათაური -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-white mb-2">მოტივაციური ციტატების გენერატორი</h1>
+            <p class="text-slate-400">აღმოაჩინე და შეინახე შენი საყვარელი ციტატები ყოველდღე</p>
+        </header>
+
+        <!-- ციტატის ბარათი -->
+        <section class="bg-slate-800 p-8 rounded-xl border border-slate-700 mb-8">
+            <p id="quote-text" class="text-xl text-white mb-4">
+                ციტატა იტვირთება...
+            </p>
+            <p id="quote-author" class="text-indigo-400 font-semibold mb-6"></p>
+
+            <!-- ღილაკები -->
+            <div class="flex flex-wrap gap-4">
+                <button id="new-quote-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg">
+                    ახალი ციტატა
+                </button>
+                <button id="save-quote-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-lg">
+                    ფავორიტებში შენახვა
+                </button>
+            </div>
+        </section>
+
+        <!-- შენახული ციტატების სია -->
+        <section class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+            <h2 class="text-xl font-bold text-white mb-4">ფავორიტი ციტატები</h2>
+            <ul id="favorites-list" class="space-y-4"></ul>
+        </section>
+
+    </div>
+
+    <!-- JavaScript ფაილის მიბმა -->
+    <script src="script.js"></script>
+</body>
+</html>
